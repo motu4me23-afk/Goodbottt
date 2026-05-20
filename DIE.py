@@ -2,7 +2,7 @@ import asyncio
 from telegram import Update
 from telegram.ext import Application, CommandHandler, CallbackContext
 
-TELEGRAM_BOT_TOKEN = '8626815765:AAFyHRsXDKoMhaeZGgSeVyFyOBkxaUek9W0'
+TELEGRAM_BOT_TOKEN = '8923987046:AAFYdPFdq6HVFs24rmHfGUM9qXMX2gbLcXI'
 ADMIN_USER_ID = 6166539084
 USERS_FILE = 'users.txt'
 attack_in_progress = False
